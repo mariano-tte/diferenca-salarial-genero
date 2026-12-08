@@ -1,4 +1,4 @@
-# Projeto 02 — Diferença salarial por gênero e setor (CPS 1985)
+# Diferença salarial por gênero e setor (CPS 1985)
 # Dados: CPS1985 (AER), 534 trabalhadores dos EUA, sem download.
 # Pergunta: qual a diferença salarial entre homens e mulheres depois de controlar por escolaridade, experiência e setor?
 library(AER)
